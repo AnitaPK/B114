@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="./assets/logo.jpeg" />
     <title>Rohit Sharma</title>
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" 
+    integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 <body bgcolor="pink">
     <header id="header">
@@ -15,12 +19,20 @@
     <nav>
         <img src="./assets/rohitSharmaImg-1.jpeg" alt="logo" width="70" height="70">
         <ul>
-            <li><a href="#">HOME</a></li>
-            <li><a href="#personalInfo">Personal Info</a></li>
-            <li><a href="#imgGallery">Image Gallery</a></li>
-            <li><a href="#">AWARDS</a></li>
-            <li><a href="#">ABOUT US</a></li>
-            <li><a href="#">CONTACT US</a></li>
+            <li><a href="#">
+                <i class="fa-solid fa-house"></i>
+                HOME</a></li>
+            <li><a href="#personalInfo"><i class="fa-solid fa-user"></i>Personal Info</a></li>
+            <li><a href="#imgGallery">
+                <i class="fa-solid fa-images"></i>
+                Image Gallery</a></li>
+            <li><a href="#"><i class="fa-solid fa-trophy"></i>AWARDS</a></li>
+            <li><a href="#">
+                <i class="fa-solid fa-circle-info"></i>
+                ABOUT US</a></li>
+            <li><a href="#">
+                <i class="fa-regular fa-address-card"></i>
+                CONTACT US</a></li>
         </ul>
     </nav>
     <main>
@@ -44,7 +56,19 @@
 
             </p>
         </section>
-        <hr>
+
+        <audio controls>
+            <source src="./assets/audio111.mpeg" />
+            <source src=".ogg" />
+            Your Browser not supported 
+        </audio>
+
+        <video controls>
+            <source src="" >
+            <source src="" >
+            Your Browser not supported 
+        </video>
+
         <section id="imgGallery">
             <h2>IMAGE GALLERY</h2>
             <div>
@@ -137,14 +161,51 @@
 
         <section id="awards">
             <h2>AWARDS</h2>
+            <details>
+                <summary>Arjuna Award</summary>
+                <p><b>2015</b> : <span>India's prestigious sports award for excellence in cricket.</span></p>
+            </details>
+            <details>
+                <summary>Major Dhyan Chand Khel Ratna</summary>
+                <p><b>2020</b><span>India's highest sporting honour.</span></p>
+           </details>
+           <details>
+                <summary>ICC ODI Player of the Year</summary>
+                <p><b>2019</b><span>Recognised for outstanding ODI performances.</span></p>
+            </details>
+            <details>
+                <summary>ICC Men's ODI Cricketer of the Year</summary>
+                <p><b>2020</b><span>Awarded for his excellent ODI performances.</span></p>
+            </details>
+            <details>
+                <summary>CEAT International Cricketer of the Year</summary>
+                <p><b>2019</b><span>Recognised for his international cricket performances.</span></p>
+            </details>
+            			
         </section>
         <section id="contactMe">
             <h2>CONTACT ME</h2>
+            <pre>
+                <address>
+                    Rohot Sharma <br>
+                    Contact Number :1234567890
+                    Email : rtyu@ghj.vokj 
+
+                </address>
+            </pre>
+            <div>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119080.23492240936!2d79.00126412777185!3d21.142154682582724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c0a5a31faf13%3A0x19b37d06d0bb3e2b!2sNagpur%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1797931188907!5m2!1sen!2sin" 
+                width="600" height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
         </section>
     </main>
     <div ><a href="#header">Go TO Top</a></div>
     <footer>
-        copyrigth to BATCH 114
+        &copy;  BATCH 114
     </footer>
 </body>
 </html>
