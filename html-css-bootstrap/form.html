@@ -8,11 +8,13 @@
 <body>
     <marquee behavior="" direction="">FILL FORM</marquee>
     <form action="" autocomplete="" onsubmit="">
+        <fieldset>
+            <legend>Register Form</legend>
         <label for="nameID">Name <sup>*</sup></label>
         <input type="text" id="nameID" value="Rahul " required name="first_name">
 
         <label for="emialID" >Email</label>
-        <input type="email" id="emialID" placeholder="admin@gmail.com" required>
+        <input type="email" id="emialID" placeholder="admin@gmail.com" required autofocus>
 
         <label for="passwordID">Password</label>
         <input type="password" id="passwordID">
@@ -52,11 +54,27 @@
         <input type="radio" id="upi" name="payMentMethod" value="upi"> <label for="cred">UPI</label> <br>
         <input type="radio" id="net" name="payMentMethod" value="netBanking"> <label for="net">Net Banking</label> <br>
 
+<hr>
 
+<label for="uniName">Select University</label>
+<select name="university_name" multiple size="2" id="uniName">
+    <option >Select university</option>
+    <option value="pune_university">Pune University</option>
+    <option value="SGU">SGU</option>
+    <option value="mumbai_university">Mumbai University</option>
+    <option value="ShivajiUniversity">Shivaji University Kolhapur</option>
+</select>
+
+<hr>
+<textarea name="" id="" rows="10" cols="20" readonly>
+    this is explaination
+</textarea>
+<hr>
         <button>REGISTER</button>
         <input type="button" value="LOGIN"/>
         <input type="submit">
         <input type="reset">
+  </fieldset>
     </form>
 </body>
 </html>
